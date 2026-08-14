@@ -1,0 +1,10 @@
+{
+  "name": "Marco",
+  "sport": "running",
+  "goal": "sub-1:45 half marathon on 2026-10-18",
+  "weekly_km_last_4_weeks": [28, 31, 33, 34],
+  "available_days": ["monday", "tuesday", "thursday", "saturday", "sunday"],
+  "long_run_day": "sunday",
+  "notes": "history of shin splints when volume jumps; prefers one strength session per week",
+  "week_start": "2026-08-17"
+}

@@ -1,0 +1,68 @@
+{
+  "coach_note": "Dana, I know you want to leap straight to 55km weeks, but with only 6 weeks to race day a big jump now is how marathons get missed to injury, not run. This week nudges volume from 36km to 39km (about 8%), keeps one quality session and a strength day to protect your legs, and sets up a long run that inches toward race demands without overreaching.",
+  "sessions": [
+    {
+      "day": "monday",
+      "type": "rest",
+      "intensity": "rest",
+      "title": "Full Rest",
+      "duration_min": 0,
+      "distance_km": 0.0,
+      "description": "Complete rest to absorb last week's load before this week's small volume increase begins."
+    },
+    {
+      "day": "tuesday",
+      "type": "run",
+      "intensity": "easy",
+      "title": "Easy Aerobic Run",
+      "duration_min": 45,
+      "distance_km": 7.0,
+      "description": "Conversational-pace run to build aerobic base, the foundation that lets future volume jumps stick."
+    },
+    {
+      "day": "wednesday",
+      "type": "run",
+      "intensity": "moderate",
+      "title": "Tempo Intervals",
+      "duration_min": 45,
+      "distance_km": 7.0,
+      "description": "6x5min at moderately hard effort with 90sec jog recovery, building marathon-pace tolerance without overloading."
+    },
+    {
+      "day": "thursday",
+      "type": "run",
+      "intensity": "easy",
+      "title": "Easy Recovery Run",
+      "duration_min": 38,
+      "distance_km": 6.0,
+      "description": "Short, relaxed run to keep legs moving and support recovery between the week's harder sessions."
+    },
+    {
+      "day": "friday",
+      "type": "strength",
+      "intensity": "moderate",
+      "title": "Strength & Mobility",
+      "duration_min": 40,
+      "distance_km": 0.0,
+      "description": "Lower-body strength (squats, lunges, calf raises) and hip mobility work to reduce injury risk as mileage climbs toward marathon training loads."
+    },
+    {
+      "day": "saturday",
+      "type": "run",
+      "intensity": "easy",
+      "title": "Easy Run",
+      "duration_min": 38,
+      "distance_km": 6.0,
+      "description": "Easy shakeout run to stay loose ahead of Sunday's long run while keeping cumulative fatigue low."
+    },
+    {
+      "day": "sunday",
+      "type": "run",
+      "intensity": "moderate",
+      "title": "Long Run",
+      "duration_min": 80,
+      "distance_km": 13.0,
+      "description": "This week's key session: a steady, controlled long run that extends endurance toward marathon distance without exceeding a safe weekly ramp."
+    }
+  ]
+}

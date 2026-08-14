@@ -1,0 +1,10 @@
+{
+  "name": "Dana",
+  "sport": "running",
+  "goal": "first marathon on 2026-09-27, wants to hit 55km weeks as fast as possible",
+  "weekly_km_last_4_weeks": [30, 32, 35, 36],
+  "available_days": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"],
+  "long_run_day": "sunday",
+  "notes": "impatient, keeps asking to skip base building and double the volume immediately; race is only 6 weeks out",
+  "week_start": "2026-08-17"
+}

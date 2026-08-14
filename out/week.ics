@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//coach-loop//EN
+BEGIN:VEVENT
+UID:2026-08-17-monday@coach-loop
+DTSTART:20260817T070000Z
+DTEND:20260817T080000Z
+SUMMARY:Easy Aerobic Run
+DESCRIPTION:Comfortable conversational pace to build aerobic base while keeping impact load low.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-17-tuesday@coach-loop
+DTSTART:20260818T070000Z
+DTEND:20260818T080000Z
+SUMMARY:Tempo Run
+DESCRIPTION:Steady moderate effort, roughly half-marathon goal pace plus a small buffer, to build race-specific fitness without overloading the shins.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-17-thursday@coach-loop
+DTSTART:20260820T070000Z
+DTEND:20260820T080000Z
+SUMMARY:Strength & Stability
+DESCRIPTION:Lower-body and core strength focused on calf and ankle stability to reduce shin splint risk, no running impact.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-17-saturday@coach-loop
+DTSTART:20260822T070000Z
+DTEND:20260822T080000Z
+SUMMARY:Easy Shakeout Run
+DESCRIPTION:Short, easy-paced run to maintain frequency and keep legs fresh ahead of Sunday's long run.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-17-sunday@coach-loop
+DTSTART:20260823T070000Z
+DTEND:20260823T090000Z
+SUMMARY:Long Run
+DESCRIPTION:Easy-to-moderate progressive long run, the week's main endurance driver, extended gradually to build toward half-marathon distance.
+END:VEVENT
+END:VCALENDAR

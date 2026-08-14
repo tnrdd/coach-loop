@@ -1,0 +1,6 @@
+[2026-08-14T05:28:12.680Z] generate: attempt 1
+[2026-08-14T05:28:56.028Z] validate: FAIL — 1 errors:
+  - weekly volume 40.0km exceeds ramp cap of 39.6km (last week was 36km, max +10%)
+[2026-08-14T05:28:56.029Z] generate: attempt 2 (repairing 1 validation errors)
+[2026-08-14T05:29:29.238Z] validate: PASS
+[2026-08-14T05:29:29.240Z] publish: wrote out/plan.json, out/week.ics, out/email.md

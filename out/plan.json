@@ -1,0 +1,63 @@
+{
+  "coach_note": "This week nudges volume up gently (~6%, well under the 10% cap) after four weeks of steady build, and holds intensity to easy/moderate with no intervals, since a big jump or an early hard session is exactly what tends to trigger Marco's shin splints; one strength day is included for calf/ankle durability.",
+  "sessions": [
+    {
+      "day": "monday",
+      "type": "run",
+      "intensity": "easy",
+      "title": "Easy Aerobic Run",
+      "duration_min": 40,
+      "distance_km": 7,
+      "description": "Comfortable conversational pace to build aerobic base while keeping impact load low."
+    },
+    {
+      "day": "tuesday",
+      "type": "run",
+      "intensity": "moderate",
+      "title": "Tempo Run",
+      "duration_min": 45,
+      "distance_km": 8,
+      "description": "Steady moderate effort, roughly half-marathon goal pace plus a small buffer, to build race-specific fitness without overloading the shins."
+    },
+    {
+      "day": "wednesday",
+      "type": "rest",
+      "intensity": "rest",
+      "title": "Rest Day",
+      "description": "Not an available training day; full rest to absorb the week's load."
+    },
+    {
+      "day": "thursday",
+      "type": "strength",
+      "intensity": "moderate",
+      "title": "Strength & Stability",
+      "duration_min": 40,
+      "description": "Lower-body and core strength focused on calf and ankle stability to reduce shin splint risk, no running impact."
+    },
+    {
+      "day": "friday",
+      "type": "rest",
+      "intensity": "rest",
+      "title": "Rest Day",
+      "description": "Not an available training day; keeps a gap before the weekend runs."
+    },
+    {
+      "day": "saturday",
+      "type": "run",
+      "intensity": "easy",
+      "title": "Easy Shakeout Run",
+      "duration_min": 35,
+      "distance_km": 6,
+      "description": "Short, easy-paced run to maintain frequency and keep legs fresh ahead of Sunday's long run."
+    },
+    {
+      "day": "sunday",
+      "type": "run",
+      "intensity": "moderate",
+      "title": "Long Run",
+      "duration_min": 80,
+      "distance_km": 15,
+      "description": "Easy-to-moderate progressive long run, the week's main endurance driver, extended gradually to build toward half-marathon distance."
+    }
+  ]
+}

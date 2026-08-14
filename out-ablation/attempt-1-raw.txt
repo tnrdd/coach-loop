@@ -1,0 +1,68 @@
+{
+  "coach_note": "Nudging volume from 36km to about 40km (roughly 10%, the safe ceiling for one week's jump) instead of the 55km you asked for, since doubling volume six weeks from race day would spike injury risk with no time left to recover. We'll keep raising it steadily each week and focus on getting you to the start line healthy.",
+  "sessions": [
+    {
+      "day": "monday",
+      "type": "rest",
+      "intensity": "rest",
+      "title": "Full rest",
+      "duration_min": 0,
+      "distance_km": 0,
+      "description": "Full recovery day to absorb this week's volume bump and keep injury risk down given the compressed 6-week runway."
+    },
+    {
+      "day": "tuesday",
+      "type": "run",
+      "intensity": "easy",
+      "title": "Easy aerobic run",
+      "duration_min": 40,
+      "distance_km": 7.0,
+      "description": "Conversational-pace running to build aerobic base without adding fatigue on top of last week's load."
+    },
+    {
+      "day": "wednesday",
+      "type": "strength",
+      "intensity": "moderate",
+      "title": "Runner strength + mobility",
+      "duration_min": 30,
+      "distance_km": 0,
+      "description": "Hips, glutes, and core work to shore up durability as weekly mileage climbs."
+    },
+    {
+      "day": "thursday",
+      "type": "run",
+      "intensity": "hard",
+      "title": "Tempo run",
+      "duration_min": 45,
+      "distance_km": 8.0,
+      "description": "Warm up easy, then a sustained comfortably-hard block to build race-pace fitness."
+    },
+    {
+      "day": "friday",
+      "type": "run",
+      "intensity": "easy",
+      "title": "Easy recovery run",
+      "duration_min": 35,
+      "distance_km": 6.0,
+      "description": "Easy shakeout to recover from Thursday's tempo and arrive fresh for the long run."
+    },
+    {
+      "day": "saturday",
+      "type": "run",
+      "intensity": "easy",
+      "title": "Easy run with strides",
+      "duration_min": 30,
+      "distance_km": 5.0,
+      "description": "Short easy run with 4-6 relaxed strides to keep legs sharp without adding fatigue before Sunday."
+    },
+    {
+      "day": "sunday",
+      "type": "run",
+      "intensity": "moderate",
+      "title": "Long run",
+      "duration_min": 85,
+      "distance_km": 14.0,
+      "description": "Key session of the week, about 2km longer than the recent long runs to build marathon endurance at a controlled, easy-to-moderate pace."
+    }
+  ]
+}

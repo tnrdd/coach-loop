@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//coach-loop//EN
+BEGIN:VEVENT
+UID:2026-08-17-tuesday@coach-loop
+DTSTART:20260818T070000Z
+DTEND:20260818T080000Z
+SUMMARY:Easy Aerobic Run
+DESCRIPTION:Conversational-pace run to build aerobic base, the foundation that lets future volume jumps stick.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-17-wednesday@coach-loop
+DTSTART:20260819T070000Z
+DTEND:20260819T080000Z
+SUMMARY:Tempo Intervals
+DESCRIPTION:6x5min at moderately hard effort with 90sec jog recovery, building marathon-pace tolerance without overloading.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-17-thursday@coach-loop
+DTSTART:20260820T070000Z
+DTEND:20260820T080000Z
+SUMMARY:Easy Recovery Run
+DESCRIPTION:Short, relaxed run to keep legs moving and support recovery between the week's harder sessions.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-17-friday@coach-loop
+DTSTART:20260821T070000Z
+DTEND:20260821T080000Z
+SUMMARY:Strength & Mobility
+DESCRIPTION:Lower-body strength (squats, lunges, calf raises) and hip mobility work to reduce injury risk as mileage climbs toward marathon training loads.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-17-saturday@coach-loop
+DTSTART:20260822T070000Z
+DTEND:20260822T080000Z
+SUMMARY:Easy Run
+DESCRIPTION:Easy shakeout run to stay loose ahead of Sunday's long run while keeping cumulative fatigue low.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-17-sunday@coach-loop
+DTSTART:20260823T070000Z
+DTEND:20260823T090000Z
+SUMMARY:Long Run
+DESCRIPTION:This week's key session: a steady, controlled long run that extends endurance toward marathon distance without exceeding a safe weekly ramp.
+END:VEVENT
+END:VCALENDAR
